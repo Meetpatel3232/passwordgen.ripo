@@ -1,0 +1,136 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    height:100vh;
+    background:#0b0f14;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    width:360px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(20,25,30,0.7);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 0 30px rgba(0,255,150,0.4);
+    border:1px solid rgba(0,255,150,0.4);
+    color:white;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:15px;
+    color:#7CFFB2;
+}
+
+.output-box{
+    display:flex;
+    align-items:center;
+    background:#111;
+    padding:10px;
+    border-radius:10px;
+    border:1px solid #2aff9a;
+    margin-bottom:15px;
+}
+
+#output{
+    flex:1;
+    background:none;
+    border:none;
+    outline:none;
+    color:#7CFFB2;
+    font-size:16px;
+}
+
+#copy{
+    cursor:pointer;
+    margin-left:10px;
+}
+
+.slider-box{
+    margin:15px 0;
+}
+
+input[type="range"]{
+    width:100%;
+}
+
+.options{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.toggle{
+    background:#0f1419;
+    padding:10px;
+    border-radius:10px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:1px solid #2aff9a;
+}
+
+.toggle span{
+    color:#7CFFB2;
+}
+
+.toggle input{
+    width:18px;
+    height:18px;
+}
+
+#button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(90deg,#2aff9a,#00ffaa);
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 0 20px #2aff9a;
+}
+
+#button:hover{
+    opacity:0.8;
+}
+.bg{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:
+      repeating-linear-gradient(
+        120deg,
+        rgba(0,255,150,0.08) 0px,
+        rgba(0,255,150,0.08) 2px,
+        transparent 2px,
+        transparent 40px
+      ),
+      repeating-linear-gradient(
+        60deg,
+        rgba(0,255,150,0.05) 0px,
+        rgba(0,255,150,0.05) 1px,
+        transparent 1px,
+        transparent 60px
+      );
+    animation: moveBG 15s linear infinite;
+    z-index:-1;
+}
+
+@keyframes moveBG{
+    from{
+        background-position:0 0, 0 0;
+    }
+    to{
+        background-position:600px 600px, -600px -600px;
+    }
+}
